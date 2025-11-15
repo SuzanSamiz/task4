@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+:root {
+    --padding-left: 188px;
+    --padding-right: 176px;
+    --padding-x: 24px;
+    --text-primary: #272D38;
+    --font-nav-size: 14px;
+    --font-nav1-size: 18px;
+
+
+}
+
+.responsive-container {
+    padding: 0 var(--padding-x) !important;
+}
+
+.custom-color {
+    color: var(--text-primary) !important;
+}
+
+.custum-size-nav {
+    font-size: var(--font-nav1-size) !important;
+}
+
+.--py {
+    padding: 97px var(--padding-left) !important;
+}
+
+.hero-sub {
+    color: var(--text-primary) !important;
+}
+
+.btn-primary {
+    background: #8EADD5 !important;
+    border: none !important;
+}
+
+.btn-primary:hover {
+    opacity: 0.5 !important;
+}
+.--bg-color{
+    background-color: #F6F6F6 !important;
+    border-radius: 8px !important;
+    border: none;
+}
+
+/* image sizing */
+.hero-img {
+    max-width: 520px;
+}
+
+.feature-img {
+    max-width: 450px;
+}
+.fs-48{
+    font-size: 48px !important;
+}
+.--pr{
+    padding-right: var(--padding-left) !important;
+}
+.--pl{
+    padding-left: var(--padding-left) !important;
+}
+.--paddingr{
+    padding-right: 89px;
+    padding-top: 100px;
+}
+.fs-18{
+    font-size:var(--font-nav1-size) ;
+}
+
+
+@media (max-width: 767.98px) {
+    .hero-img {
+        max-width: 340px;
+        margin-top: 1.5rem;
+    }
+
+    .custom-size {
+        font-size: var(--font-nav-size) !important;
+    }
+
+    .--py {
+        padding: 95px 25px 0 !important;
+    }
+
+    .--width {
+        width: 80px !important;
+    }
+
+    .--width-box {
+        max-width: 380px !important;
+    }
+        .section-vertical {
+        padding: 48px 0;
+    }
+
+    .feature-img {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+    .fs-sm-32{
+        font-size: 32px !important;
+    }
+    .--pr {
+        padding:var(--padding-x) !important;
+    }
+    .--pr1 {
+        padding:var(--padding-x) !important;
+    }
+    .--pl{
+        padding:var(--padding-x) !important;
+    }
+    .--paddingr{
+        padding:56px 35px 0 !important;
+    }
+}
+@media (min-width: 992px) {
+    .responsive-container {
+        padding-right: var(--padding-right) !important;
+        padding-left: var(--padding-left) !important;
+    }
+    .hero-title {
+        line-height: 1.1;
+        font-size: 64px !important;
+    }
+
+    .hero-sub {
+        font-size: var(--font-nav1-size) !important;
+        margin-bottom: 39px !important;
+    }
+
+}
